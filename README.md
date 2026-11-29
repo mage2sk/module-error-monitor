@@ -405,6 +405,10 @@ These steps leave the `panth_error_group` and `panth_error_event` tables, the co
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-error-monitor/issues](https://github.com/mage2sk/module-error-monitor/issues)
 
+## Community
+
+Join [CTRL + ALT + AI](https://discord.gg/jkpZJfQGYP), a free Discord community to share prompts, compare AI tools, and learn from real experiments with agents and automation.
+
 ## Documentation
 
 [USER_GUIDE.md](USER_GUIDE.md) covers how capture works, a configuration reference for each group, reviewing errors in the admin, the cron jobs and CLI commands, silencing deploy noise, the security model of the JavaScript endpoint, and troubleshooting.
