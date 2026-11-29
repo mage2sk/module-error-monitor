@@ -32,14 +32,14 @@ Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed 
 |---|---|
 | Magento Open Source | 2.4.4 to 2.4.9 |
 | Adobe Commerce | 2.4.4 to 2.4.9 |
-| PHP | 8.1, 8.2, 8.3, 8.4 |
+| PHP | 8.1, 8.2, 8.3, 8.4, 8.5 |
 
-Composer constraints from `composer.json`: `magento/framework ^103.0`, `magento/module-backend ^102.0`, `magento/module-config ^101.2`, `magento/module-store ^101.1`, `magento/module-cron ^100.4`, `magento/module-email ^101.1`, `magento/module-ui ^101.2`; PHP `~8.1.0||~8.2.0||~8.3.0||~8.4.0`.
+Composer constraints from `composer.json`: `magento/framework ^103.0`, `magento/module-backend ^102.0`, `magento/module-config ^101.2`, `magento/module-store ^101.1`, `magento/module-cron ^100.4`, `magento/module-email ^101.1`, `magento/module-ui ^101.2`; PHP `~8.1.0||~8.2.0||~8.3.0||~8.4.0||~8.5.0`.
 
 ## Requirements
 
 - Magento Open Source or Adobe Commerce 2.4.4 to 2.4.9.
-- PHP 8.1, 8.2, 8.3 or 8.4.
+- PHP 8.1, 8.2, 8.3, 8.4 or 8.5.
 - `mage2kishan/module-core` (module `Panth_Core`), required with no version constraint. It provides the `Panth\Core\Helper\AbstractConfig` base class used by the configuration helper and the parent admin menu item `Panth_Core::panth_extensions`.
 - A working Magento cron for the summary email and the cleanup job.
 - A working mail transport if the summary email is enabled.
