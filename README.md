@@ -401,7 +401,7 @@ These steps leave the `panth_error_group` and `panth_error_event` tables, the co
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-error-monitor.html](https://kishansavaliya.com/magento-2-error-monitor.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-error-monitor/issues](https://github.com/mage2sk/module-error-monitor/issues)
 
